@@ -1,7 +1,7 @@
-
+<p align="center">
 <img src="./assets/LOQ.gif" align="center" width="500" alt="LOQ Laptop">
 
-
+</p>
 <p align="center">
  <img
     src="assets/name-gradient.svg"
