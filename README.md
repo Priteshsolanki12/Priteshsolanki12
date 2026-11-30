@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/LOQ.gif" align="center" width="100" alt="LOQ Laptop">
+<img src="./assets/LOQ.gif" align="center" width="250" alt="LOQ Laptop">
 
 </p>
 <p align="center">
