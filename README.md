@@ -1,19 +1,17 @@
 
-<table border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="LOQ.gif" width="100%" />
-    </td>
-    <td width="50%" align="right" valign="middle">
-      <p>
-        🎓 B.Tech CSE Student<br><br>
-        💻 MERN Stack Developer<br><br>
-        🚀 Building Scalable Web Solutions<br><br>
-        🧩 Problem Solver
-      </p>
-    </td>
-  </tr>
-</table>
+<img align="left" width="48%" src="./LOQ.gif" />
+
+<div align="right">
+
+🎓 B.Tech CSE Student
+
+💻 MERN Stack Developer
+
+🚀 Building Scalable Web Solutions
+
+🧩 Problem Solver
+
+</div>
 
 <p align="center">
  <img
