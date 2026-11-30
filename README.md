@@ -1,9 +1,23 @@
 <p >
-<img
+
+    - 🎓 B.Tech CSE Student
+      - 💻 MERN Stack Developer
+      - 🚀 Building scalable web applications
+      - 🧩 Problem Solver
+</p>
+
+<div align="center">
+  <img
     src="assets/LOQ.gif"
     width="50%"
 />
-</p>
+  <p align="left">
+    🎓 B.Tech CSE Student<br>
+    💻 MERN Stack Developer<br>
+    🚀 Building Scalable Web Solutions<br>
+    🧩 Problem Solver
+  </p>
+</div>
 
 <p align="center">
  <img
