@@ -1,18 +1,5 @@
 
-
-<div align="left">
-
-🎓 B.Tech CSE Student
-
-💻 MERN Stack Developer
-
-🚀 Building Scalable Web Solutions
-
-🧩 Problem Solver
-
-</div>
-
-<img src="./assets/LOQ.gif" align="right" width="500" alt="LOQ Laptop">
+<img src="./assets/LOQ.gif" align="center" width="500" alt="LOQ Laptop">
 
 
 <p align="center">
