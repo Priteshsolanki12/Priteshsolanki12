@@ -4,7 +4,7 @@
     src="assets/LOQ.gif"
     width="50%"
 />
-  <p align="left">
+  <p align="right">
     🎓 B.Tech CSE Student<br>
     💻 MERN Stack Developer<br>
     🚀 Building Scalable Web Solutions<br>
