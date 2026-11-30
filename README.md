@@ -12,7 +12,7 @@
 
 </div>
 
-<img src="./assets/LOQ.gif" align="left" width="500" alt="LOQ Laptop">
+<img src="./assets/LOQ.gif" align="right" width="500" alt="LOQ Laptop">
 
 
 <p align="center">
