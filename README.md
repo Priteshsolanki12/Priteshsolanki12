@@ -1,8 +1,9 @@
-
+<p align="center">
 <img
     src="assets/LOQ.gif"
     width="70%"
 />
+</p>
 
 <p align="center">
   <img
