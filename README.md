@@ -1,3 +1,9 @@
+
+<img
+    src="assets/LOQ.gif"
+    width="100%"
+/>
+
 <p align="center">
   <img
     src="assets/name-gradient.svg"
@@ -5,8 +11,6 @@
     alt="Hi, I'm Pritesh Solanki"
   />
 </p>
-
-
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
 <h4 >•  Co-Founder at @7Blocks</h4>
