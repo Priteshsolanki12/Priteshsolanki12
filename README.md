@@ -1,7 +1,6 @@
 
-<img align="left" width="48%" src="./LOQ.gif" />
 
-<div align="right">
+<div align="left">
 
 🎓 B.Tech CSE Student
 
@@ -12,6 +11,9 @@
 🧩 Problem Solver
 
 </div>
+
+<img align="right" width="50%" src=".assets/LOQ.gif" />
+
 
 <p align="center">
  <img
