@@ -1,7 +1,7 @@
 <p align="center">
 <img
     src="assets/LOQ.gif"
-    width="65%"
+    width="10%"
 />
 </p>
 
