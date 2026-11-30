@@ -1,10 +1,3 @@
-<p >
-
-    - 🎓 B.Tech CSE Student
-      - 💻 MERN Stack Developer
-      - 🚀 Building scalable web applications
-      - 🧩 Problem Solver
-</p>
 
 <div align="center">
   <img
