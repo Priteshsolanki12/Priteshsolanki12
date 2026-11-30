@@ -1,16 +1,19 @@
 
-<div>
-  <img
-    src="assets/LOQ.gif"
-    width="50%"
-   />
-  <p align="right">
-    🎓 B.Tech CSE Student<br>
-    💻 MERN Stack Developer<br>
-    🚀 Building Scalable Web Solutions<br>
-    🧩 Problem Solver
-  </p>
-</div>
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="LOQ.png" width="100%" />
+    </td>
+    <td width="50%" align="right" valign="middle">
+      <p>
+        🎓 B.Tech CSE Student<br><br>
+        💻 MERN Stack Developer<br><br>
+        🚀 Building Scalable Web Solutions<br><br>
+        🧩 Problem Solver
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
  <img
