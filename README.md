@@ -2,7 +2,7 @@
 <table border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="LOQ.png" width="100%" />
+      <img src="LOQ.gif" width="100%" />
     </td>
     <td width="50%" align="right" valign="middle">
       <p>
