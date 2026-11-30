@@ -1,9 +1,9 @@
 
-<div align="center">
+<div>
   <img
     src="assets/LOQ.gif"
     width="50%"
-/>
+   />
   <p align="right">
     🎓 B.Tech CSE Student<br>
     💻 MERN Stack Developer<br>
