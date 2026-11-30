@@ -5,14 +5,11 @@
     alt="Hi, I'm Pritesh Solanki"
   />
 </p>
-<h3 align="center">A passionate software developer from India</h3>
-
-
 
 
 ## 👨‍💻 About Me
 
-
+<h4 >•  Co-Founder at @7Blocks</h4>
 🚀 MERN Stack Developer | 💻 Passionate Coder | 🌱 Lifelong Learner | 🧠 DSA Enthusiast
 
 Hi there! I'm a MERN (MongoDB, Express.js, React.js, Node.js) developer who enjoys building dynamic, responsive, and scalable web applications. Alongside full-stack development, I'm passionate about solving Data Structures and Algorithms (DSA) problems on platforms like LeetCode and GeeksforGeeks to sharpen my problem-solving skills.
