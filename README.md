@@ -1,4 +1,4 @@
-<table border="1" cellpadding="20" cellspacing="0">
+<table height="500" border="1" cellpadding="20" cellspacing="0">
   <tr>
     <td align="center">
 
