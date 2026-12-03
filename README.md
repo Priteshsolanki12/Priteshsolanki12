@@ -1,5 +1,5 @@
-<table height="500" border="1" cellpadding="20" cellspacing="0">
-  <tr>
+<table  border="1" cellpadding="20" cellspacing="0">
+  <tr height="100">
     <td align="center">
 
   <img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
