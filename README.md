@@ -1,15 +1,15 @@
-<table>
-<tr>
-<td align="center">
+<table border="1" cellpadding="20" cellspacing="0">
+  <tr>
+    <td align="center">
 
-<img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
+  <img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
 
-<br>
+  <br><br>
 
-<img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
+  <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
 
-</td>
-</tr>
+  </td>
+  </tr>
 </table>
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
