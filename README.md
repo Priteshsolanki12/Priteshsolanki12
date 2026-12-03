@@ -1,17 +1,16 @@
-<div style="border: 1px solid #30363d; padding: 20px; border-radius: 10px; background-color: #0d1117;">
-<p align="center">
-<img src="./assets/LOQ.gif" align="center" width="300" alt="LOQ Laptop">
+<table>
+<tr>
+<td align="center">
 
-</p>
-<p align="center">
- <img
-    src="assets/name-gradient.svg"
-    width="100%"
-    alt="Hi, I'm Pritesh Solanki"
-  />
-</p>
+<img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
 
-</div>
+<br>
+
+<img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
+
+</td>
+</tr>
+</table>
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
 <h4 >•  Co-Founder at @7Blocks</h4>
