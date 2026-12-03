@@ -1,7 +1,4 @@
-<div align="end">
-   
-  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
-</div>
+
 
 <table  border="1" cellpadding="20" cellspacing="0">
   <tr height="100">
@@ -14,6 +11,11 @@
   </td>
   </tr>
 </table>
+
+<div align="end">
+   
+  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
+</div>
 
 
 <h4 >•  Co-Founder at @7Blocks</h4>
