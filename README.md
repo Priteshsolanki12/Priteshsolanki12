@@ -4,8 +4,6 @@
 
   <img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
 
-  <br><br>
-
   <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
 
   </td>
