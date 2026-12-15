@@ -1,12 +1,11 @@
+<p align="left">
+    <img src="https://komarev.com/ghpvc/?username=Priteshsolanki12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 <div align="center">
  <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
 </div>
 
 <img align="right" src="./assets/LOQ.gif" width="420" alt="coding gif"/>
-
-<p align="left">
-    <img src="https://komarev.com/ghpvc/?username=Priteshsolanki12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
 
 - <h4 >  Co-Founder at @7Blocks</h4>
   
