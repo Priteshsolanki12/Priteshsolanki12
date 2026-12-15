@@ -2,15 +2,10 @@
  <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
 </div>
 
-
-
 <img align="right" src="./assets/LOQ.gif" width="420" alt="coding gif"/>
 
 <p align="left">
     <img src="https://komarev.com/ghpvc/?username=Priteshsolanki12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
- 
-   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
-</div>
 </p>
 
 - <h4 >  Co-Founder at @7Blocks</h4>
@@ -19,9 +14,13 @@
 - 🔧 Focused on writing clean, efficient, and maintainable code
 - 🧩 Actively practicing DSA to improve coding logic and efficiency
 - 🌐 Enthusiastic about modern web technologies and backend systems
-  
 
+</div>
 
+<div align="end">
+ 
+ [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
+</div>
 
 
 <div align="center"> 
