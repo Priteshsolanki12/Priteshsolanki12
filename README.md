@@ -1,12 +1,10 @@
 <div align="center">
-
  <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
-
 </div>
 
 
 
-<img align="right" src="./assets/LOQ.gif" width="220" alt="coding gif"/>
+<img align="right" src="./assets/LOQ.gif" width="520" alt="coding gif"/>
 
 <p align="left">
     <img src="https://komarev.com/ghpvc/?username=Priteshsolanki12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
