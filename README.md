@@ -1,31 +1,29 @@
+<div align="center">
+
+ <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
+
+</div>
 
 
-<table  border="1" cellpadding="20" cellspacing="0">
-  <tr height="100">
-    <td align="center">
 
-  <img src="./assets/LOQ.gif" width="300" alt="LOQ Laptop">
+<img align="right" src="./assets/LOQ.gif" width="220" alt="coding gif"/>
 
-  <img src="assets/name-gradient.svg" width="100%" alt="Hi, I'm Pritesh Solanki">
+<p align="left">
+    <img src="https://komarev.com/ghpvc/?username=Priteshsolanki12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-  </td>
-  </tr>
-</table>
+- <h4 >  Co-Founder at @7Blocks</h4>
+  
+- 🚀 MERN Stack Developer || 💻 Passionate Coder || 🧠 DSA Enthusiast.
+- 🔧 Focused on writing clean, efficient, and maintainable code
+- 🧩 Actively practicing DSA to improve coding logic and efficiency
+- 🌐 Enthusiastic about modern web technologies and backend systems
+  
 
 <div align="end">
    
   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritesh_x07_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priteshsolanki07/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipritesh226@gmail.com)
 </div>
-
-
-<h4 >•  Co-Founder at @7Blocks</h4>
-🚀 MERN Stack Developer | 💻 Passionate Coder | 🌱 Lifelong Learner | 🧠 DSA Enthusiast
-
-Hi there! I'm a MERN (MongoDB, Express.js, React.js, Node.js) developer who enjoys building dynamic, responsive, and scalable web applications. Alongside full-stack development, I'm passionate about solving Data Structures and Algorithms (DSA) problems on platforms like LeetCode and GeeksforGeeks to sharpen my problem-solving skills.
-
-🔧 Focused on writing clean, efficient, and maintainable code
-🧩 Actively practicing DSA to improve coding logic and efficiency
-🌐 Enthusiastic about modern web technologies and backend systems
 
 
 <div align="center"> 
